@@ -1,0 +1,10 @@
+{
+    "llaves_cruce": {
+        "TIPO IDENTIFICACION USUARIO": "tipo_documento",
+        "NUMERO IDENTIFICACION USUARIO": "numero_identificacion"
+    },
+    "config_proceso": {
+        "ventana_meses": 12,
+        "archivo_referencia": "mas_reciente"
+    }
+}

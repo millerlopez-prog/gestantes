@@ -1,0 +1,26 @@
+{
+    "fuentes": {
+        "avicena": {
+            "directorio": "G:/.shortcut-targets-by-id/1wT-pRaNOECz6KC5hndveeLOIGY381o4T/Alteryx/Proyectos/23.Cohorte_Gestantes/03.Fuentes/3.1 Query_Avicena_Mes/Input",
+            "patron": "cohorte_de_gestantes_EPS_*.csv",
+            "prioridad": 1,
+            "descripcion": "Fuente principal de captación de gestantes - Datos clinicos"
+        },
+        "sigires": {
+            "directorio": "G:/.shortcut-targets-by-id/1wT-pRaNOECz6KC5hndveeLOIGY381o4T/Alteryx/Proyectos/23.Cohorte_Gestantes/03.Fuentes/3.9 SIGIRES/Informe Mensual",
+            "patron": "Informe_Cohorte_Gestantes_*.txt",
+            "nombre_base": "Informe_Cohorte_Gestantes_",
+            "prioridad": 2,
+            "descripcion": "Fuente secundaria de captación de sigires"
+        },
+        "reporte_semanal": {
+            "directorio": "G:/.shortcut-targets-by-id/1e2ieoJan65FyqTpnYzMsthsoUCq0DTBS/6. Resultados en Salud/PYTHON/Proyectos/23. Gestantes/04.Salidas/02. Reporte Semanal",
+            "patron": "*.xlsx",
+            "prioridad": 3,
+            "hojas_interes": [
+                "Tipo2",
+                "Tipo3"
+            ]
+        }
+    }
+}
